@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALL POST</title>
+    <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+    <h1>QUORA POST</h1>
+    <% for (const post of posts) { %>   <!-- CHANGED: added const -->
+        <div class="post">
+            <h3 class="user">
+                @ <%= post.username %>
+            </h3>
+            <h4 class="content"><%= post.content %></h4>   <!-- CHANGED -->
+            <a href="/posts/<%= post.id %>">see the results</a>        <!-- CHANGED: relative link -->
+            <a href="/posts/<%= post.id %>/edit">EDIT</a>              <!-- CHANGED: relative link -->
+            <form method="post" action="/posts/<%= post.id %>?_method=DELETE">
+                <button>DELETE POST</button>
+            </form>
+        </div>
+    <% } %>
+    <br/>
+    <br/>
+    <a href="/posts/new">CREATE NEW POST</a>   <!-- CHANGED: relative link -->
+</body>
+</html>

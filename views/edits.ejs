@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDIT POST</title>
+    <link rel="stylesheet" href="/style.css"/>   <!-- ADDED -->
+</head>
+<body>
+    <h2>EDIT THIS POST</h2>
+    <p>POST ID: <%= post.id %></p>
+    <p>USERNAME: <%= post.username %></p>   <!-- CHANGED: typo fixed -->
+    <form method="post" action="/posts/<%= post.id %>?_method=PATCH">
+        <textarea name="content" required><%= post.content %></textarea>   <!-- CHANGED: name, no extra space, required -->
+        <button>SUBMIT</button>
+    </form>
+</body>
+</html>
