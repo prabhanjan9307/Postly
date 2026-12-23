@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NEW POST</title>
-    <link rel="stylesheet" href="/style.css"/>   <!-- ADDED -->
+    <link rel="stylesheet" href="/style.css"/>
 </head>
 <body>
-    <form method="post" action="/posts">
-        <input placeholder="enter username" name="username" required /><br/>   <!-- CHANGED: required -->
-        <textarea placeholder="write your post" name="content" required></textarea><br/>   <!-- CHANGED: name, no space, required -->
-        <button>SUBMIT</button>
+    <%- include("partials/navbar") %>
+    <h1>New Post</h1>
+    <form method="post" action="/posts" class="card">
+        <textarea name="content" placeholder="write your post" required></textarea>
+        <button>Submit</button>
     </form>
 </body>
 </html>

@@ -1,0 +1,13 @@
+<nav class="navbar">
+    <a href="/posts" class="brand">QUORA POST</a>
+    <div class="nav-right">
+        <% if (currentUser) { %>
+            <span>Hi, <%= currentUser.username %></span>
+            <a href="/posts/new" class="btn">New Post</a>
+            <form method="post" action="/logout"><button class="secondary">Logout</button></form>
+        <% } else { %>
+            <a href="/login">Login</a>
+            <a href="/signup" class="btn">Sign up</a>
+        <% } %>
+    </div>
+</nav>
