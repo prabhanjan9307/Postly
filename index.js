@@ -65,6 +65,10 @@ let posts = [
     },
 ];
 
+app.get("/", (req, res) => {
+    res.redirect("/posts");
+});
+
 // ---------- AUTH ----------
 app.get("/signup", (req, res) => {
     res.render("signup.ejs", { error: null });
