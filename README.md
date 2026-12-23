@@ -71,6 +71,10 @@ A post-sharing web app built with Node.js, Express and EJS. Users can sign up, l
     └── login.ejs         # Login form
 ```
 
+## Deploy
+
+Deployed on Render:- https://postly-17gn.onrender.com
+
 ## Run Locally
 
 1. Clone the repository
